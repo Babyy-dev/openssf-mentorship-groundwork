@@ -1,0 +1,20 @@
+title: go-gemara capabilities
+metadata:
+  id: GEMARA.SDK.CAP
+  type: CapabilityCatalog
+  gemara-version: "1.6.0"
+  version: 0.1.0
+  description: What go-gemara does.
+  author:
+    id: Babyy-dev
+    name: Rishabh Raj
+    type: Human
+groups:
+  - id: spec-sync
+    title: Spec synchronisation
+    description: Keeping the SDK in step with the Gemara specification.
+capabilities:
+  - id: GEMARA.SDK.CAP01
+    title: Generate Go types from the specification
+    description: make generate builds generated_types.go and SchemaVersion from the pinned Gemara release.
+    group: spec-sync

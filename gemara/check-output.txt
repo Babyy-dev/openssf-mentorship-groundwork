@@ -1,0 +1,7 @@
+valid  1-guidance.yaml
+valid  2-capabilities.yaml
+valid  3-threats.yaml
+valid  4-controls.yaml
+valid  5-policy.yaml
+valid  6-evaluation-log.yaml
+control result: Needs Review (v1.5.0 pinned, v1.6.0 latest)

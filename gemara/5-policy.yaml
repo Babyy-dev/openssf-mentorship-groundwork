@@ -1,0 +1,44 @@
+title: go-gemara release policy
+metadata:
+  id: GEMARA.SDK.POL
+  type: Policy
+  gemara-version: "1.6.0"
+  version: 0.1.0
+  description: Adopts the go-gemara controls for releases.
+  author:
+    id: Babyy-dev
+    name: Rishabh Raj
+    type: Human
+  mapping-references:
+    - id: GEMARA.SDK.CTL
+      title: go-gemara controls
+      version: 0.1.0
+contacts:
+  responsible:
+    - name: go-gemara contributors
+  accountable:
+    - name: go-gemara maintainers
+scope:
+  in:
+    technologies: [go-gemara]
+imports:
+  catalogs:
+    - reference-id: GEMARA.SDK.CTL
+adherence:
+  assessment-plans:
+    - id: PLAN01
+      requirement-id: GEMARA.SDK.CTL01.AR01
+      frequency: before every release
+      evaluation-methods:
+        - id: check-sh-1
+          type: Behavioral
+          mode: Automated
+          required: true
+    - id: PLAN02
+      requirement-id: GEMARA.SDK.CTL01.AR02
+      frequency: before every release
+      evaluation-methods:
+        - id: check-sh-2
+          type: Behavioral
+          mode: Automated
+          required: true

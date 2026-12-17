@@ -1,0 +1,35 @@
+metadata:
+  id: GEMARA.SDK.EVAL
+  type: EvaluationLog
+  gemara-version: "1.6.0"
+  description: Result of check.sh on go-gemara 3ef3eef.
+  author: {id: check-sh, name: check.sh, type: Software}
+  mapping-references:
+    - {id: GEMARA.SDK.CTL, title: go-gemara controls, version: 0.1.0}
+    - {id: GEMARA.SDK.POL, title: go-gemara release policy, version: 0.1.0}
+target: {id: go-gemara, name: go-gemara, type: Software, uri: "https://github.com/gemaraproj/go-gemara"}
+result: Needs Review
+evaluations:
+  - name: Keep generated types in step with the specification
+    result: Needs Review
+    message: Pinned to v1.5.0, latest release is v1.6.0.
+    control: {reference-id: GEMARA.SDK.CTL, entry-id: GEMARA.SDK.CTL01}
+    assessment-logs:
+      - requirement: {reference-id: GEMARA.SDK.CTL, entry-id: GEMARA.SDK.CTL01.AR01}
+        plan: {reference-id: GEMARA.SDK.POL, entry-id: PLAN01}
+        description: Types match the pinned version
+        result: Passed
+        message: make generate compared with commit 3ef3eef
+        applicability: [release]
+        steps: ["run make generate, then git status"]
+        steps-executed: 1
+        start: "2026-12-17T11:20:55Z"
+      - requirement: {reference-id: GEMARA.SDK.CTL, entry-id: GEMARA.SDK.CTL01.AR02}
+        plan: {reference-id: GEMARA.SDK.POL, entry-id: PLAN02}
+        description: Pin is the latest release
+        result: Needs Review
+        message: pinned v1.5.0, latest v1.6.0
+        applicability: [release]
+        steps: ["compare SPECVERSION with the latest gemara release"]
+        steps-executed: 1
+        start: "2026-12-17T11:20:55Z"

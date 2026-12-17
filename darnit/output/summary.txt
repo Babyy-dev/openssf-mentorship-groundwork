@@ -1,0 +1,20 @@
+test modules that fail to import only without Baseline: 5
+  tests/darnit/context_integrity/test_ci_provider_canonical.py
+  tests/darnit/context_integrity/test_detection_failures.py
+  tests/darnit/context_integrity/test_reads_do_not_write.py
+  tests/darnit/context_integrity/test_user_files_survive.py
+  tests/darnit/parity/tier1
+tests that pass with Baseline but fail without it: 397 (in 61 files)
+files among them that never mention Baseline: 12
+  tests/darnit/agent/test_remediate_platform_policy.py
+  tests/darnit/config/test_context_filtering.py
+  tests/darnit/context/test_auto_detect.py
+  tests/darnit/harness/test_answer_sources.py
+  tests/darnit/harness/test_driver.py
+  tests/darnit/parity/tier1/test_auto_discovery.py
+  tests/darnit/parity/tier1/test_comparator.py
+  tests/darnit/parity/tier1/test_comparator_adversarial.py
+  tests/darnit/parity/tier1/test_corpus_inventory.py
+  tests/darnit/parity/tier1/test_fixture_meta.py
+  tests/darnit/parity/tier1/test_mcp_vs_harness.py
+  tests/darnit/parity/tier2/test_backend_extensibility.py

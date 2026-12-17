@@ -1,0 +1,400 @@
+E        +  where False = register_implementation_handlers('amber')
+
+tests/darnit/test_plugin_handler_registration.py:83: AssertionError
+_ TestProtocolMethodNaming.test_in_tree_plugins_use_only_register_handlers[darnit_csl.implementation-CommunitySpecImplementation] _
+
+self = <tests.darnit.test_plugin_handler_registration.TestProtocolMethodNaming object at 0x10fe85bd0>
+module = 'darnit_csl.implementation', cls = 'CommunitySpecImplementation'
+
+    @pytest.mark.unit
+    @pytest.mark.parametrize(
+        ("module", "cls"),
+        [
+            ("darnit_baseline.implementation", "OSPSBaselineImplementation"),
+            ("darnit_csl.implementation", "CommunitySpecImplementation"),
+            ("darnit_gittuf.implementation", "GittufImplementation"),
+            ("darnit_hello.implementation", "HelloImplementation"),
+            ("darnit_amber.implementation", "AmberImplementation"),
+            ("darnit_testchecks.implementation", "CustomStepsImplementation"),
+        ],
+    )
+    def test_in_tree_plugins_use_only_register_handlers(self, module: str, cls: str) -> None:
+        import importlib
+    
+>       implementation = getattr(importlib.import_module(module), cls)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/darnit/test_plugin_handler_registration.py:125: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<python>/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1406: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1371: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1314: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:491: in _call_with_frames_removed
+    ???
+<frozen importlib._bootstrap>:1406: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1371: in _find_and_load
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'darnit_csl', import_ = <function _gcd_import at 0x109b17e20>
+
+>   ???
+E   ModuleNotFoundError: No module named 'darnit_csl'
+
+<frozen importlib._bootstrap>:1335: ModuleNotFoundError
+_ TestProtocolMethodNaming.test_in_tree_plugins_use_only_register_handlers[darnit_gittuf.implementation-GittufImplementation] _
+
+self = <tests.darnit.test_plugin_handler_registration.TestProtocolMethodNaming object at 0x10fe216e0>
+module = 'darnit_gittuf.implementation', cls = 'GittufImplementation'
+
+    @pytest.mark.unit
+    @pytest.mark.parametrize(
+        ("module", "cls"),
+        [
+            ("darnit_baseline.implementation", "OSPSBaselineImplementation"),
+            ("darnit_csl.implementation", "CommunitySpecImplementation"),
+            ("darnit_gittuf.implementation", "GittufImplementation"),
+            ("darnit_hello.implementation", "HelloImplementation"),
+            ("darnit_amber.implementation", "AmberImplementation"),
+            ("darnit_testchecks.implementation", "CustomStepsImplementation"),
+        ],
+    )
+    def test_in_tree_plugins_use_only_register_handlers(self, module: str, cls: str) -> None:
+        import importlib
+    
+>       implementation = getattr(importlib.import_module(module), cls)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/darnit/test_plugin_handler_registration.py:125: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<python>/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1406: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1371: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1314: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:491: in _call_with_frames_removed
+    ???
+<frozen importlib._bootstrap>:1406: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1371: in _find_and_load
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'darnit_gittuf', import_ = <function _gcd_import at 0x109b17e20>
+
+>   ???
+E   ModuleNotFoundError: No module named 'darnit_gittuf'
+
+<frozen importlib._bootstrap>:1335: ModuleNotFoundError
+_ TestProtocolMethodNaming.test_in_tree_plugins_use_only_register_handlers[darnit_amber.implementation-AmberImplementation] _
+
+self = <tests.darnit.test_plugin_handler_registration.TestProtocolMethodNaming object at 0x10fc97410>
+module = 'darnit_amber.implementation', cls = 'AmberImplementation'
+
+    @pytest.mark.unit
+    @pytest.mark.parametrize(
+        ("module", "cls"),
+        [
+            ("darnit_baseline.implementation", "OSPSBaselineImplementation"),
+            ("darnit_csl.implementation", "CommunitySpecImplementation"),
+            ("darnit_gittuf.implementation", "GittufImplementation"),
+            ("darnit_hello.implementation", "HelloImplementation"),
+            ("darnit_amber.implementation", "AmberImplementation"),
+            ("darnit_testchecks.implementation", "CustomStepsImplementation"),
+        ],
+    )
+    def test_in_tree_plugins_use_only_register_handlers(self, module: str, cls: str) -> None:
+        import importlib
+    
+>       implementation = getattr(importlib.import_module(module), cls)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+tests/darnit/test_plugin_handler_registration.py:125: 
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+<python>/importlib/__init__.py:88: in import_module
+    return _bootstrap._gcd_import(name[level:], package, level)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+<frozen importlib._bootstrap>:1406: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1371: in _find_and_load
+    ???
+<frozen importlib._bootstrap>:1314: in _find_and_load_unlocked
+    ???
+<frozen importlib._bootstrap>:491: in _call_with_frames_removed
+    ???
+<frozen importlib._bootstrap>:1406: in _gcd_import
+    ???
+<frozen importlib._bootstrap>:1371: in _find_and_load
+    ???
+_ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ _ 
+
+name = 'darnit_amber', import_ = <function _gcd_import at 0x109b17e20>
+
+>   ???
+E   ModuleNotFoundError: No module named 'darnit_amber'
+
+<frozen importlib._bootstrap>:1335: ModuleNotFoundError
+____ TestProtocolMethodNaming.test_csl_step_type_registers_through_the_hook ____
+
+self = <tests.darnit.test_plugin_handler_registration.TestProtocolMethodNaming object at 0x10fe83150>
+monkeypatch = <_pytest.monkeypatch.MonkeyPatch object at 0x118d5def0>
+
+    @pytest.mark.unit
+    def test_csl_step_type_registers_through_the_hook(self, monkeypatch: pytest.MonkeyPatch) -> None:
+        """darnit-csl registered at import before #451; a registry reset must not lose its step type."""
+        import darnit.sieve.handler_registry as handler_registry
+    
+        monkeypatch.setattr(handler_registry, "_sieve_handler_registry", None)
+        assert get_sieve_handler_registry().get("csl_llm_if_present") is None
+    
+>       assert register_implementation_handlers("community-spec") is True
+E       AssertionError: assert False is True
+E        +  where False = register_implementation_handlers('community-spec')
+
+tests/darnit/test_plugin_handler_registration.py:170: AssertionError
+___________________ test_each_audit_sees_only_its_framework ____________________
+
+repo = PosixPath('<tmp>/pytest-10/test_each_audit_sees_only_its_0/repo')
+
+    def test_each_audit_sees_only_its_framework(repo: Path) -> None:
+        reproducibility_cold = _ids(repo, "amber")
+        baseline = _ids(repo, "openssf-baseline")
+        reproducibility_warm = _ids(repo, "amber")
+    
+>       assert reproducibility_cold and all(i.startswith("RE-") for i in reproducibility_cold)
+E       assert ([])
+
+tests/darnit/tools/test_audit_control_scope.py:54: AssertionError
+----------------------------- Captured stderr call -----------------------------
+INFO: Project context for when-clause evaluation: {'languages': []}
+INFO: Registered 64 controls from openssf-baseline.toml
+WARNING: No detectors registered for context key 'github_owner_type'
+INFO: Project context for when-clause evaluation: {'languages': []}
+WARNING: OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING: OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /user could not be measured (unavailable): no recorded response for GET /user
+WARNING: OSPS-AC-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING: OSPS-BR-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-BR-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=10 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=10
+WARNING: OSPS-BR-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+WARNING: OSPS-GV-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-LE-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-LE-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING: OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING: OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases/latest could not be measured (unavailable): no recorded response for GET /repos/o/r/releases/latest
+WARNING: OSPS-QA-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-QA-01.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-AC-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/actions/permissions/workflow could not be measured (unavailable): no recorded response for GET /repos/o/r/actions/permissions/workflow
+WARNING: OSPS-VM-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/private-vulnerability-reporting could not be measured (unavailable): no recorded response for GET /repos/o/r/private-vulnerability-reporting
+WARNING: OSPS-VM-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/security-advisories?state=published&per_page=1 could not be measured (unavailable): no recorded response for GET /repos/o/r/security-advisories?state=published&per_page=1
+WARNING: OSPS-BR-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+INFO: Project context for when-clause evaluation: {'languages': []}
+WARNING: OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING: OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /user could not be measured (unavailable): no recorded response for GET /user
+WARNING: OSPS-AC-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING: OSPS-BR-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-GV-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-LE-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-LE-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING: OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING: OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases/latest could not be measured (unavailable): no recorded response for GET /repos/o/r/releases/latest
+WARNING: OSPS-QA-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-QA-01.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING: OSPS-BR-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=10 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=10
+WARNING: OSPS-BR-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+WARNING: OSPS-AC-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/actions/permissions/workflow could not be measured (unavailable): no recorded response for GET /repos/o/r/actions/permissions/workflow
+WARNING: OSPS-VM-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/private-vulnerability-reporting could not be measured (unavailable): no recorded response for GET /repos/o/r/private-vulnerability-reporting
+WARNING: OSPS-VM-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/security-advisories?state=published&per_page=1 could not be measured (unavailable): no recorded response for GET /repos/o/r/security-advisories?state=published&per_page=1
+WARNING: OSPS-BR-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+------------------------------ Captured log call -------------------------------
+INFO     darnit.tools.audit:audit.py:1087 Project context for when-clause evaluation: {'languages': []}
+INFO     darnit.tools.audit:audit.py:97 Registered 64 controls from openssf-baseline.toml
+WARNING  darnit.context.sieve:sieve.py:166 No detectors registered for context key 'github_owner_type'
+INFO     darnit.tools.audit:audit.py:1087 Project context for when-clause evaluation: {'languages': []}
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /user could not be measured (unavailable): no recorded response for GET /user
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=10 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=10
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-GV-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases/latest could not be measured (unavailable): no recorded response for GET /repos/o/r/releases/latest
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-QA-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-QA-01.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/actions/permissions/workflow could not be measured (unavailable): no recorded response for GET /repos/o/r/actions/permissions/workflow
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-VM-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/private-vulnerability-reporting could not be measured (unavailable): no recorded response for GET /repos/o/r/private-vulnerability-reporting
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-VM-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/security-advisories?state=published&per_page=1 could not be measured (unavailable): no recorded response for GET /repos/o/r/security-advisories?state=published&per_page=1
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+INFO     darnit.tools.audit:audit.py:1087 Project context for when-clause evaluation: {'languages': []}
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /user could not be measured (unavailable): no recorded response for GET /user
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /orgs/o could not be measured (unavailable): no recorded response for GET /orgs/o
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-GV-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/license could not be measured (unavailable): no recorded response for GET /repos/o/r/license
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-LE-03.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases/latest could not be measured (unavailable): no recorded response for GET /repos/o/r/releases/latest
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-QA-01.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-QA-01.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r could not be measured (unavailable): no recorded response for GET /repos/o/r
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-02.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=10 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=10
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-AC-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/actions/permissions/workflow could not be measured (unavailable): no recorded response for GET /repos/o/r/actions/permissions/workflow
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-VM-03.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/private-vulnerability-reporting could not be measured (unavailable): no recorded response for GET /repos/o/r/private-vulnerability-reporting
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-VM-04.01: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/security-advisories?state=published&per_page=1 could not be measured (unavailable): no recorded response for GET /repos/o/r/security-advisories?state=published&per_page=1
+WARNING  darnit.sieve.builtin_handlers:builtin_handlers.py:177 OSPS-BR-02.02: gh_api handler could not complete (error_class=unavailable): Platform API call /repos/o/r/releases?per_page=5 could not be measured (unavailable): no recorded response for GET /repos/o/r/releases?per_page=5
+=============================== warnings summary ===============================
+tests/darnit/server/test_builtin_list.py:15
+  darnit/tests/darnit/server/test_builtin_list.py:15: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/darnit/server/test_builtin_list.py:22
+  darnit/tests/darnit/server/test_builtin_list.py:22: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/darnit/server/test_builtin_list.py:29
+  darnit/tests/darnit/server/test_builtin_list.py:29: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/darnit/server/test_builtin_list.py:43
+  darnit/tests/darnit/server/test_builtin_list.py:43: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/darnit/server/test_builtin_list.py:65
+  darnit/tests/darnit/server/test_builtin_list.py:65: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/darnit/server/test_builtin_list.py:84
+  darnit/tests/darnit/server/test_builtin_list.py:84: PytestUnknownMarkWarning: Unknown pytest.mark.asyncio - is this a typo?  You can register custom marks to avoid this warning - for details, see https://docs.pytest.org/en/stable/how-to/mark.html
+    @pytest.mark.asyncio
+
+tests/darnit/context/test_dot_project.py::TestDotProjectNewFields::test_read_parses_new_top_level_fields
+tests/darnit/context/test_dot_project.py::TestDotProjectNewFieldsMapper::test_mapper_maps_new_top_level_fields
+  darnit/packages/darnit/src/darnit/context/dot_project.py:441: DeprecationWarning: The .project/ specification field `cncf_slack_channel` is deprecated upstream. This alias is still accepted by darnit and will be removed in a future release. Migrate to the `slack_channels` list form defined in the CNCF spec: https://github.com/cncf/automation/tree/main/utilities/dot-project
+    config = self._parse_config(data)
+
+tests/darnit/core/test_terminal.py::TestTtyStreams::test_close_attempts_both_streams_when_first_raises_oserror
+  dout/.venv-with-baseline/lib/python3.14/site-packages/_pytest/unraisableexception.py:63: PytestUnraisableExceptionWarning: Exception ignored while finalizing file <tests.darnit.core.test_terminal.TestTtyStreams.test_close_attempts_both_streams_when_first_raises_oserror.<locals>._FailingCloseStream object at 0x1146f6f80>: None
+  
+  Traceback (most recent call last):
+    File "darnit/tests/darnit/core/test_terminal.py", line 31, in close
+      raise OSError("close failed")
+  OSError: close failed
+  
+  
+    warnings.warn(pytest.PytestUnraisableExceptionWarning(msg))
+
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_valid_yes_citing_text_in_files[anthropic-claude-sonnet-5-/v1/messages-dummy-anthropic-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_yes_citing_text_not_in_files[anthropic-claude-sonnet-5-/v1/messages-dummy-anthropic-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_clean_no[anthropic-claude-sonnet-5-/v1/messages-dummy-anthropic-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_inconclusive[anthropic-claude-sonnet-5-/v1/messages-dummy-anthropic-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_http_500_unavailable[anthropic-claude-sonnet-5-/v1/messages-dummy-anthropic-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_malformed_body_evaluation[anthropic-claude-sonnet-5-/v1/messages-dummy-anthropic-key]
+  dout/.venv-with-baseline/lib/python3.14/site-packages/pydantic_ai/providers/anthropic.py:456: UserWarning: `dict` fields are not supported by Anthropic in strict mode (including `NativeOutput`, which is automatically selected when thinking is enabled). Anthropic's schema transformation sets `additionalProperties` to `false`, which forces the model to return `{}`. Use a `list` of `tuple[str, str]`, or a `TypedDict` or `dataclass` with explicit `key` and `value` fields, or set `output_type=PromptedOutput(...)`.
+    warnings.warn(
+
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_valid_yes_citing_text_in_files[openai-gpt-5-/v1/responses-dummy-openai-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_yes_citing_text_not_in_files[openai-gpt-5-/v1/responses-dummy-openai-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_clean_no[openai-gpt-5-/v1/responses-dummy-openai-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_inconclusive[openai-gpt-5-/v1/responses-dummy-openai-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_http_500_unavailable[openai-gpt-5-/v1/responses-dummy-openai-key]
+tests/darnit/harness/test_fake_endpoint_providers.py::TestFakeEndpointProviders::test_malformed_body_evaluation[openai-gpt-5-/v1/responses-dummy-openai-key]
+  dout/.venv-with-baseline/lib/python3.14/site-packages/pydantic_ai/models/__init__.py:2202: DeprecatedModelWarning: Model 'openai:gpt-5' is deprecated by its provider, with a retirement date of 2026-12-11. It recommends 'gpt-6.1-sol' instead. See https://developers.openai.com/api/docs/deprecations#2026-06-11-gpt-5-and-o3-model-deprecations
+    warnings.warn(
+
+tests/darnit/server/test_builtin_tools.py::TestToolRegistryBuiltin::test_load_builtin_handler
+  darnit/tests/darnit/server/test_builtin_tools.py:119: DeprecationWarning: 'asyncio.iscoroutinefunction' is deprecated and slated for removal in Python 3.16; use inspect.iscoroutinefunction() instead
+    assert asyncio.iscoroutinefunction(handler)
+
+-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html
+=========================== short test summary info ============================
+FAILED tests/darnit/config/test_strict_framework_loading.py::test_composite_registers_its_sources_step_types
+FAILED tests/darnit/core/test_handlers.py::TestDarnitBaselineIntegration::test_resolve_other_installed_implementation_modules
+FAILED tests/darnit/core/test_module_path_policy.py::TestAccepted::test_core_and_installed_implementation_modules_resolve[darnit_csl.mcp_tools:remediate_community_spec]
+FAILED tests/darnit/core/test_module_path_policy.py::TestAccepted::test_core_and_installed_implementation_modules_resolve[darnit_gittuf.implementation:GittufImplementation]
+FAILED tests/darnit/core/test_module_path_policy.py::TestAccepted::test_core_and_installed_implementation_modules_resolve[darnit_amber.implementation:AmberImplementation]
+FAILED tests/darnit/core/test_module_path_policy.py::TestAccepted::test_allowed_set_comes_from_implementation_entry_points
+FAILED tests/darnit/core/test_module_path_policy.py::TestAccepted::test_allowed_set_is_recomputed_after_discovery_reset
+FAILED tests/darnit/core/test_module_path_policy.py::TestRefused::test_module_outside_policy_is_refused[os:system]
+FAILED tests/darnit/core/test_module_path_policy.py::TestRefused::test_module_outside_policy_is_refused[subprocess:run]
+FAILED tests/darnit/core/test_module_path_policy.py::TestRefused::test_module_outside_policy_is_refused[builtins:eval]
+FAILED tests/darnit/core/test_module_path_policy.py::TestRefused::test_module_outside_policy_is_refused[os.path:exists]
+FAILED tests/darnit/core/test_module_path_policy.py::TestRefused::test_module_outside_policy_is_refused[darnit_not_installed_xyz.tools:run]
+FAILED tests/darnit/core/test_module_path_policy.py::TestRefused::test_module_outside_policy_is_refused[darnitx.core:thing]
+FAILED tests/darnit/core/test_module_path_policy.py::TestRefused::test_module_outside_policy_is_refused[yaml:safe_load]
+FAILED tests/darnit/harness/test_cli.py::TestHelpDiscoverability::test_help_lists_harness_subcommand
+FAILED tests/darnit/server/test_builtin_list.py::test_missing_framework_name_returns_error
+FAILED tests/darnit/server/test_builtin_list.py::test_invalid_framework_name_returns_error
+FAILED tests/darnit/server/test_builtin_list.py::test_load_controls_failure_returns_error
+FAILED tests/darnit/server/test_builtin_list.py::test_valid_framework_hello_structure
+FAILED tests/darnit/server/test_builtin_list.py::test_valid_framework_openssf_baseline_levels
+FAILED tests/darnit/server/test_builtin_list.py::test_merges_python_registry_controls
+FAILED tests/darnit/server/test_confirm_tool_per_framework.py::TestExposedParameters::test_csl_server_exposes_a_neutral_tool_with_only_csl_keys
+FAILED tests/darnit/server/test_confirm_tool_per_framework.py::TestExposedParameters::test_every_framework_server_without_its_own_tool_gets_the_neutral_one
+FAILED tests/darnit/server/test_confirm_tool_per_framework.py::TestRecording::test_neutral_tool_records_a_csl_value
+FAILED tests/darnit/server/test_factory.py::TestShippedFrameworkTools::test_the_community_spec_module_path_tool_is_among_them
+FAILED tests/darnit/server/test_registry.py::TestToolRegistry::test_load_handler_from_installed_implementation
+FAILED tests/darnit/server/test_tool_surface.py::test_tool_surface_matches_record[gittuf]
+FAILED tests/darnit/server/test_tool_surface.py::test_tool_surface_matches_record[amber]
+FAILED tests/darnit/sieve/test_registration_collisions.py::TestReporting::test_composite_audit_reports_its_sources_refusals
+FAILED tests/darnit/test_cli.py::test_resolve_profile_ids_reads_the_loaded_framework_config
+FAILED tests/darnit/test_cli.py::test_plan_profile_shows_community_spec_required_files
+FAILED tests/darnit/test_cli.py::test_plan_profile_unknown_to_the_loaded_framework_fails
+FAILED tests/darnit/test_cli.py::test_profiles_command_lists_profiles_from_the_framework_config
+FAILED tests/darnit/test_cli.py::test_validate_command_executes_on_all_shipped_frameworks
+FAILED tests/darnit/test_error_class_happy_path.py::TestHappyPathByteForByteInvariance::test_regenerated_output_matches_prefeature_baseline
+FAILED tests/darnit/test_plugin_handler_registration.py::TestRegisterImplementationHandlers::test_registers_reproducibility_handlers
+FAILED tests/darnit/test_plugin_handler_registration.py::TestRegisterImplementationHandlers::test_works_when_discovery_cache_is_already_warm
+FAILED tests/darnit/test_plugin_handler_registration.py::TestRegisterImplementationHandlers::test_is_idempotent
+FAILED tests/darnit/test_plugin_handler_registration.py::TestProtocolMethodNaming::test_in_tree_plugins_use_only_register_handlers[darnit_csl.implementation-CommunitySpecImplementation]
+FAILED tests/darnit/test_plugin_handler_registration.py::TestProtocolMethodNaming::test_in_tree_plugins_use_only_register_handlers[darnit_gittuf.implementation-GittufImplementation]
+FAILED tests/darnit/test_plugin_handler_registration.py::TestProtocolMethodNaming::test_in_tree_plugins_use_only_register_handlers[darnit_amber.implementation-AmberImplementation]
+FAILED tests/darnit/test_plugin_handler_registration.py::TestProtocolMethodNaming::test_csl_step_type_registers_through_the_hook
+FAILED tests/darnit/tools/test_audit_control_scope.py::test_each_audit_sees_only_its_framework
+ERROR tests/darnit/remediation/test_plan_contract.py
+ERROR tests/darnit/test_skills_spec.py
+ERROR tests/darnit/config/test_expr_references.py::test_every_shipped_expression_loads
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[amber.toml]
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[openssf-baseline.toml]
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[community-spec-optional.toml]
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[community-spec.toml]
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[gittuf.toml]
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[hello.toml]
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[testchecks-steps.toml]
+ERROR tests/darnit/config/test_strict_framework_loading.py::test_shipped_framework_loads[testchecks.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[github_branch_protection]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[generate_threat_model]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[gittuf_verify_policy]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[gittuf_commits_signed]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[repro_deps_pinned]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[repro_build_env_declared]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[repro_hermetic_build]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[repro_witness_attestation]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[repro_provenance_exists]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[repro_bit_for_bit]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[csl_llm_if_present]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[testchecks_readme_description]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[testchecks_readme_quality]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::TestBuiltinDeclarations::test_shipped_plugin_step_type_declares_settings[testchecks_ci_config]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[amber.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[openssf-baseline.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[community-spec-optional.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[community-spec.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[gittuf.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[hello.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[testchecks-steps.toml]
+ERROR tests/darnit/sieve/test_handler_registry_metadata.py::test_declared_settings_cover_shipped_steps[testchecks.toml]
+43 failed, 4245 passed, 9 skipped, 3 deselected, 22 warnings, 33 errors in 101.92s (0:01:41)

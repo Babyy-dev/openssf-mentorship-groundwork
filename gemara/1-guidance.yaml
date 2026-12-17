@@ -1,0 +1,22 @@
+title: go-gemara objectives
+type: Best Practice
+metadata:
+  id: GEMARA.SDK.GUIDE
+  type: GuidanceCatalog
+  gemara-version: "1.6.0"
+  version: 0.1.0
+  description: What go-gemara is meant to achieve.
+  author:
+    id: Babyy-dev
+    name: Rishabh Raj
+    type: Human
+groups:
+  - id: spec-sync
+    title: Spec synchronisation
+    description: Keeping the SDK in step with the Gemara specification.
+guidelines:
+  - id: GEMARA.SDK.GL01
+    title: Follow the released specification
+    objective: Go users work with the same model the current Gemara release describes.
+    group: spec-sync
+    state: Active

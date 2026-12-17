@@ -1,0 +1,49 @@
+title: go-gemara controls
+metadata:
+  id: GEMARA.SDK.CTL
+  type: ControlCatalog
+  gemara-version: "1.6.0"
+  version: 0.1.0
+  description: Checks that answer the failure modes.
+  author:
+    id: Babyy-dev
+    name: Rishabh Raj
+    type: Human
+  applicability-groups:
+    - id: release
+      title: Release
+      description: Checked before a go-gemara release.
+  mapping-references:
+    - id: GEMARA.SDK.GUIDE
+      title: go-gemara objectives
+      version: 0.1.0
+    - id: GEMARA.SDK.THR
+      title: go-gemara failure modes
+      version: 0.1.0
+groups:
+  - id: spec-sync
+    title: Spec synchronisation
+    description: Keeping the SDK in step with the Gemara specification.
+controls:
+  - id: GEMARA.SDK.CTL01
+    title: Keep generated types in step with the specification
+    objective: Notice when the SDK no longer matches the current specification release.
+    group: spec-sync
+    state: Active
+    guidelines:
+      - reference-id: GEMARA.SDK.GUIDE
+        entries:
+          - reference-id: GEMARA.SDK.GL01
+    threats:
+      - reference-id: GEMARA.SDK.THR
+        entries:
+          - reference-id: GEMARA.SDK.THR01
+    assessment-requirements:
+      - id: GEMARA.SDK.CTL01.AR01
+        text: Generated types MUST match the pinned specification version.
+        applicability: [release]
+        state: Active
+      - id: GEMARA.SDK.CTL01.AR02
+        text: The pinned specification version MUST be the latest release, or an open issue MUST explain why not.
+        applicability: [release]
+        state: Active

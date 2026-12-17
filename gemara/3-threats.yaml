@@ -1,0 +1,28 @@
+title: go-gemara failure modes
+metadata:
+  id: GEMARA.SDK.THR
+  type: ThreatCatalog
+  gemara-version: "1.6.0"
+  version: 0.1.0
+  description: How go-gemara can fail its objectives.
+  author:
+    id: Babyy-dev
+    name: Rishabh Raj
+    type: Human
+  mapping-references:
+    - id: GEMARA.SDK.CAP
+      title: go-gemara capabilities
+      version: 0.1.0
+groups:
+  - id: spec-sync
+    title: Spec synchronisation
+    description: Keeping the SDK in step with the Gemara specification.
+threats:
+  - id: GEMARA.SDK.THR01
+    title: SDK falls behind the specification without notice
+    description: The pinned version stays on an old release. CI still reports the types as in sync, because it compares them with the pin and not with the latest release.
+    group: spec-sync
+    capabilities:
+      - reference-id: GEMARA.SDK.CAP
+        entries:
+          - reference-id: GEMARA.SDK.CAP01
